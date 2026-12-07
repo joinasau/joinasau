@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="HOLO-DECK MK.IV — Skill Matrix JON.Y.S">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, "JetBrains Mono", "Cascadia Code", Consolas, monospace; }
+      .sans { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .spin { transform-origin: 600px 175px; animation: spin 18s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      .circuit { stroke-dasharray: 7 9; animation: flow 1.8s linear infinite; }
+      @keyframes flow { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
+      .b1 { transform-origin: 1120px 30px; animation: eq 1.1s ease-in-out infinite; }
+      .b2 { transform-origin: 1128px 30px; animation: eq 0.9s ease-in-out 0.2s infinite; }
+      .b3 { transform-origin: 1136px 30px; animation: eq 1.2s ease-in-out 0.4s infinite; }
+      .b4 { transform-origin: 1144px 30px; animation: eq 0.8s ease-in-out 0.1s infinite; }
+      @keyframes eq { 0%, 100% { transform: scaleY(0.4); } 50% { transform: scaleY(1); } }
+    </style>
+  </defs>
+
+  <!-- Chassis -->
+  <rect x="1" y="1" width="1198" height="308" rx="20" fill="#0a0514" stroke="#a855f7" stroke-opacity="0.5"/>
+  <rect x="12" y="12" width="1176" height="286" rx="14" fill="#06030d" stroke="#7c3aed" stroke-opacity="0.35"/>
+
+  <!-- Top Console Header -->
+  <rect x="12" y="12" width="1176" height="36" rx="14" fill="#120824"/>
+  <text x="32" y="34" class="mono" font-size="12" font-weight="700" fill="#c084fc" letter-spacing="2">JON.Y.S // HOLO-DECK MK.IV — SKILL MATRIX (34 PERKS · 6 MÓDULOS)</text>
+
+  <!-- Equalizer Bars -->
+  <rect x="1118" y="19" width="4" height="14" rx="2" fill="#e879f9" class="b1"/>
+  <rect x="1126" y="19" width="4" height="14" rx="2" fill="#c084fc" class="b2"/>
+  <rect x="1134" y="19" width="4" height="14" rx="2" fill="#a855f7" class="b3"/>
+  <rect x="1142" y="19" width="4" height="14" rx="2" fill="#e879f9" class="b4"/>
+
+  <!-- Circuit Trails Center to 6 Branches -->
+  <path d="M 600 175 L 490 95 L 430 95" fill="none" stroke="#e879f9" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M 600 175 L 490 95 L 430 95" fill="none" stroke="#e879f9" stroke-width="2" class="circuit"/>
+
+  <path d="M 600 175 L 430 175" fill="none" stroke="#a855f7" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M 600 175 L 430 175" fill="none" stroke="#a855f7" stroke-width="2" class="circuit"/>
+
+  <path d="M 600 175 L 490 255 L 430 255" fill="none" stroke="#c084fc" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M 600 175 L 490 255 L 430 255" fill="none" stroke="#c084fc" stroke-width="2" class="circuit"/>
+
+  <path d="M 600 175 L 710 95 L 770 95" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M 600 175 L 710 95 L 770 95" fill="none" stroke="#38bdf8" stroke-width="2" class="circuit"/>
+
+  <path d="M 600 175 L 770 175" fill="none" stroke="#e879f9" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M 600 175 L 770 175" fill="none" stroke="#e879f9" stroke-width="2" class="circuit"/>
+
+  <path d="M 600 175 L 710 255 L 770 255" fill="none" stroke="#c084fc" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M 600 175 L 710 255 L 770 255" fill="none" stroke="#c084fc" stroke-width="2" class="circuit"/>
+
+  <!-- Central Core Reactor -->
+  <circle cx="600" cy="175" r="70" fill="none" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="6 7" class="spin"/>
+  <circle cx="600" cy="175" r="52" fill="#130826" stroke="#c084fc" stroke-width="2"/>
+  <text x="600" y="177" text-anchor="middle" class="sans" font-size="34" font-weight="900" fill="#f5f3ff">34</text>
+  <text x="600" y="197" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#c084fc" letter-spacing="2">PERKS ATIVOS</text>
+
+  <!-- Left 3 Branch Cards -->
+  <g transform="translate(36 66)">
+    <rect width="394" height="58" rx="12" fill="#120824" stroke="#e879f9" stroke-opacity="0.65"/>
+    <text x="16" y="24" class="mono" font-size="11" font-weight="700" fill="#e879f9">01 // CYBERSEC &amp; PENTEST</text>
+    <text x="16" y="44" class="mono" font-size="12" fill="#f5f3ff">Pentest IA · Hacker Ético · Code Review · MITRE/NIST</text>
+    <text x="378" y="34" text-anchor="end" class="sans" font-size="15" font-weight="900" fill="#e879f9">7</text>
+  </g>
+
+  <g transform="translate(36 146)">
+    <rect width="394" height="58" rx="12" fill="#120824" stroke="#a855f7" stroke-opacity="0.65"/>
+    <text x="16" y="24" class="mono" font-size="11" font-weight="700" fill="#c084fc">02 // FRONTEND &amp; UI</text>
+    <text x="16" y="44" class="mono" font-size="12" fill="#f5f3ff">React · Next.js · TypeScript · Tailwind · Mobile 60fps</text>
+    <text x="378" y="34" text-anchor="end" class="sans" font-size="15" font-weight="900" fill="#c084fc">6</text>
+  </g>
+
+  <g transform="translate(36 226)">
+    <rect width="394" height="58" rx="12" fill="#120824" stroke="#c084fc" stroke-opacity="0.65"/>
+    <text x="16" y="24" class="mono" font-size="11" font-weight="700" fill="#c084fc">04 // IA &amp; AUTOMAÇÃO</text>
+    <text x="16" y="44" class="mono" font-size="12" fill="#f5f3ff">Multi-Agente CLI · LLMs Locais · Linux Shell · PDF</text>
+    <text x="378" y="34" text-anchor="end" class="sans" font-size="15" font-weight="900" fill="#c084fc">5</text>
+  </g>
+
+  <!-- Right 3 Branch Cards -->
+  <g transform="translate(770 66)">
+    <rect width="394" height="58" rx="12" fill="#120824" stroke="#38bdf8" stroke-opacity="0.55"/>
+    <text x="16" y="24" class="mono" font-size="11" font-weight="700" fill="#38bdf8">03 // BACKEND &amp; ENGENHARIA</text>
+    <text x="16" y="44" class="mono" font-size="12" fill="#f5f3ff">Node.js · PHP · Java · Python · Eng. Software</text>
+    <text x="378" y="34" text-anchor="end" class="sans" font-size="15" font-weight="900" fill="#38bdf8">6</text>
+  </g>
+
+  <g transform="translate(770 146)">
+    <rect width="394" height="58" rx="12" fill="#120824" stroke="#e879f9" stroke-opacity="0.65"/>
+    <text x="16" y="24" class="mono" font-size="11" font-weight="700" fill="#e879f9">05 // 3D &amp; EDIÇÃO DE VÍDEO</text>
+    <text x="16" y="44" class="mono" font-size="12" fill="#f5f3ff">Blender 3D · Blockbench · Hyperframes · Motion</text>
+    <text x="378" y="34" text-anchor="end" class="sans" font-size="15" font-weight="900" fill="#e879f9">5</text>
+  </g>
+
+  <g transform="translate(770 226)">
+    <rect width="394" height="58" rx="12" fill="#120824" stroke="#c084fc" stroke-opacity="0.65"/>
+    <text x="16" y="24" class="mono" font-size="11" font-weight="700" fill="#c084fc">06 // GESTÃO &amp; BASE</text>
+    <text x="16" y="44" class="mono" font-size="12" fill="#f5f3ff">ADM (Fac.) · Inglês &amp; Espanhol · TI · CNPJ PJ</text>
+    <text x="378" y="34" text-anchor="end" class="sans" font-size="15" font-weight="900" fill="#c084fc">5</text>
+  </g>
+</svg>

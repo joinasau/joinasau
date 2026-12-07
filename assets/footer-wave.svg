@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="JON.Y.S Footer">
+  <defs>
+    <radialGradient id="footGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#090513" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mono { font-family: ui-monospace, "JetBrains Mono", "Cascadia Code", Consolas, monospace; }
+      .wave { stroke-dasharray: 26 14; animation: wave 3.2s linear infinite; }
+      @keyframes wave { from { stroke-dashoffset: 80; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="108" rx="18" fill="#090513" stroke="#a855f7" stroke-opacity="0.45"/>
+  <rect x="1" y="1" width="1198" height="108" rx="18" fill="url(#footGlow)"/>
+
+  <!-- Cyber Wave Line -->
+  <path d="M 20 82 L 320 82 L 340 62 L 358 92 L 376 70 L 392 82 L 810 82 L 828 64 L 844 90 L 860 72 L 876 82 L 1180 82" fill="none" stroke="#7c3aed" stroke-opacity="0.4" stroke-width="2"/>
+  <path d="M 20 82 L 320 82 L 340 62 L 358 92 L 376 70 L 392 82 L 810 82 L 828 64 L 844 90 L 860 72 L 876 82 L 1180 82" fill="none" stroke="#e879f9" stroke-opacity="0.85" stroke-width="2" class="wave"/>
+
+  <text x="600" y="42" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#f5f3ff" letter-spacing="2">JON.Y.S // ROOT@JOINASAU · CNPJ 55.318.708/0001-87 · DISPONÍVEL PARA PJ &amp; FREELANCER</text>
+</svg>
